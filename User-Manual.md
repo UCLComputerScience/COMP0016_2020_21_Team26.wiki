@@ -1,5 +1,5 @@
 ## Introduction 
-NudgeMe is an application that encourages people to look after themselves, especially in this time where people are isolated, and their mental wellbeing is suffering as a result. The ways it does this are by allowing users to keep a weekly record of their wellbeing and encouraging users to share their wellbeing and go on walks. 
+NudgeMe is an application that _encourages people to look after themselves_, especially in this time where people are isolated, and their mental wellbeing is suffering as a result. The ways it does this are by allowing users to keep a weekly record of their wellbeing and encouraging users to share their wellbeing. 
 
 NudgeMe has 4 pages: 
 * Wellbeing Diary 
@@ -9,17 +9,17 @@ NudgeMe has 4 pages:
 
 ### The main features of NudgeMe for users include: 
 
-* Report wellbeing out of ten once a week 
+* **Report wellbeing** out of ten once a week 
 
-* Track wellbeing and exercise 
+* **Track** wellbeing and exercise 
 
-* Share wellbeing information with people in your life (particularly your support network) 
+* **Share wellbeing** information with people in your life 
 
-* Building a support network  
+* Building a **support network**  
 
 * Being nudged to share your wellbeing and go for a walk when wellbeing is decreasing, or steps are extremely low 
 
-* Set step goals to those in your network to encourage movement for those in your network who have low wellbeing levels or steps. 
+* **Send step goals** to those in your network to encourage movement for those in your network who have low wellbeing levels or steps. 
 
 
 # Instructions 
