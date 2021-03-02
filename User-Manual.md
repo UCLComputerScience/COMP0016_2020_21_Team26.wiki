@@ -3,8 +3,6 @@ NudgeMe has 4 pages:
 * Wellbeing Diary 
 * Home
 * Support Network 
-
-***
 * Settings
 
 ### The main features of NudgeMe for users include: 
@@ -20,6 +18,9 @@ NudgeMe has 4 pages:
 * Being nudged to share your wellbeing and go for a walk when wellbeing is decreasing, or steps are extremely low 
 
 * Set step goals to those in your network to encourage movement for those in your network who have low wellbeing levels or steps. 
+
+
+***
 
 ### How to use these features 
 **Schedule notification to report wellbeing once a week **
@@ -37,3 +38,4 @@ To do this:
 1. Click om the second number to reveal a dropdown menu that will let you pick which minute you would prefer to receive the wellbeing notification. 
 
 1. Once you have completed steps 1-3, click the ‘Reschedule’ button. 
+
