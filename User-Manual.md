@@ -27,6 +27,9 @@ NudgeMe has 4 pages:
 
 # Instructions 
 
+## How to use the Home page
+The home page can be used to view your wellbeing score from last week and your step level since your last Wellbeing Check.
+
 ## How to use the Wellbeing page
 ### What is my Wellbeing Diary?
 
