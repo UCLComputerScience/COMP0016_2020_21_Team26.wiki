@@ -1,5 +1,5 @@
 ## Introduction 
-NudgeMe is an application that _encourages people to look after themselves_, especially in this time where people are isolated, and their mental wellbeing is suffering as a result. The ways it does this are by allowing users to keep a weekly record of their wellbeing and encouraging users to share their wellbeing. 
+NudgeMe is an application that _encourages people to look after themselves_, especially in this time where people are isolated, and their mental wellbeing is suffering as a result. The ways it does this are by allowing users to keep a **weekly record of their wellbeing** and **encouraging users to share** their wellbeing. 
 
 NudgeMe has 4 pages: 
 * Wellbeing Diary 
@@ -28,23 +28,23 @@ NudgeMe has 4 pages:
 ## How to use the Wellbeing page
 ### What is my Wellbeing Diary?
 
-Your Wellbeing Diary is a graph that displays your wellbeing levels, and step counts from past weeks. 
+Your Wellbeing Diary is a graph that displays your **wellbeing levels and step counts from past weeks.** 
 
 ### How to view my Wellbeing Diary
 
-You can find wellbeing and step data from past weeks on the ‘Wellbeing’ page. It is represented by a bar chart, where purple bars represent wellbeing levels, and blue bars represent steps for each week.  
+You can find **wellbeing and step data from past weeks** on the ‘Wellbeing’ page. It is represented by a bar chart, where **purple bars represent wellbeing levels**, and **blue bars represent steps** for each week.  
 
-During week 1, there will be no blue bar as NudgeMe only started counting your steps when you downloaded the app. Therefore, your first wellbeing check had a step count of 0.  
+_During week 1_, there will be no blue bar as NudgeMe only started counting your steps when you downloaded the app. Therefore, your first wellbeing check had a step count of 0.  
 
-The green region on the graph represents the range between the minimum 1000 weekly steps that is healthy and the recommended 70,000 steps per week.  
+The **green region** on the graph represents the range between the **minimum 1000 weekly steps** that is healthy and the **recommended 70,000 steps** per week.  
 
-### Share Wellbeing Diary with people who are not in your network
+### Share Wellbeing Diary pdf with people who are not in your network
 
-If you want to share your wellbeing diary with people who are not in your network using a 3rd party messaging app: 
+If you want to share a pdf of your wellbeing diary with people who are not in your network **using a 3rd party messaging app**: 
 
-1. Navigate to the Wellbeing Diary page of the app and click the share button at the bottom.  
+1. Navigate to the Wellbeing Diary page of the app and **click the share button at the bottom**.  
 
-1. Choose the third-party app you wish to share with and send a pdf containing your graph to them. 
+1. Choose the third-party app you wish to share with and **send a pdf** containing your graph to them. 
 
 If you want to share your wellbeing diary with people who are in your network, navigate to the _Share Wellbeing Diary with people in my support network_ section.
 
