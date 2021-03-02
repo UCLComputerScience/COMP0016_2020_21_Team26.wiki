@@ -1,9 +1,11 @@
 # How to use NudgeMe
 NudgeMe has 4 pages: 
-> * Wellbeing Diary (Wellbeing in the Navigation bar)
-> * Home
-> * Support Network 
-> * Settings
+* Wellbeing Diary 
+* Home
+* Support Network 
+
+***
+* Settings
 
 ### The main features of NudgeMe for users include: 
 
