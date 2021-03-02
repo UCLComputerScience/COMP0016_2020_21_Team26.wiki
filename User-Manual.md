@@ -40,7 +40,7 @@ To do this:
 1. Once you have completed steps 1-3, click the ‘Reschedule’ button. 
 
 **How to use the Wellbeing page**
-_What is my Wellbeing Diary? _
+_What is my Wellbeing Diary?_
 
 Your Wellbeing Diary is a graph that displays your wellbeing levels, and step counts from past weeks. 
 
@@ -52,7 +52,7 @@ During week 1, there will be no blue bar as NudgeMe only started counting your s
 
 The green region on the graph represents the range between the minimum 1000 weekly steps that is healthy and the recommended 70,000 steps per week.  
 
-_Share Wellbeing Diary with people using a 3rd party messaging app _
+_Share Wellbeing Diary with people using a 3rd party messaging app_
 
 If you want to share your wellbeing diary with people who are not in your support network: 
 
