@@ -50,13 +50,15 @@ During week 1, there will be no blue bar as NudgeMe only started counting your s
 
 The green region on the graph represents the range between the minimum 1000 weekly steps that is healthy and the recommended 70,000 steps per week.  
 
-### Share Wellbeing Diary with people using a 3rd party messaging app
+### Share Wellbeing Diary with people who are not in your network
 
-If you want to share your wellbeing diary with people who are not in your support network: 
+If you want to share your wellbeing diary with people who are not in your network using a 3rd party messaging app: 
 
 1. Navigate to the Wellbeing Diary page of the app and click the share button at the bottom.  
 
 1. Choose the third-party app you wish to share with and send a pdf containing your graph to them. 
+
+If you want to share your wellbeing diary with people who are in your network, navigate to the Share Wellbeing Diary with people in my support network section.
 
 ## How to use the Support network page 
 
