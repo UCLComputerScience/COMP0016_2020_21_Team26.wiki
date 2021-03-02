@@ -22,10 +22,9 @@ NudgeMe has 4 pages:
 
 
 ## Instructions 
-### How to use these features 
-**Schedule notification to report wellbeing once a week**
+## How to schedule your Wellbeing Check notification
 
-You will be asked to choose a date and time for your ‘Wellbeing Check’ notification in the onboarding process when you first download the app. 
+You will be asked to choose a date and time for your ‘Wellbeing Check’ notification in the onboarding process when you first download the app. Clicking on this notification will prompt you to report your wellbeing once a week.
 
 You can **change the date and time of this notification** in the Settings page.  
 
