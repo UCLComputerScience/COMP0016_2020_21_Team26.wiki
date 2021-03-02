@@ -51,52 +51,51 @@ If you want to share your wellbeing diary with people who are in your network, n
 ## How to use the Support network page 
 
 ### What is a support network? 
-Your support network is a list of people that you would be willing to share your wellbeing diary with. Sharing your wellbeing diary can help you start conversations about your mental wellbeing with people in your life. 
+Your support network is a **list of people** that you would be willing to **share your wellbeing diary with**. Sharing your wellbeing diary can help you start conversations about your mental wellbeing with people in your life. 
  
 ### How to add people to my support network 
 You can only add people who already have NudgeMe downloaded on their phone. 
 
 Navigate to the Network page to add people to your network. 
 
-**To add someone who you are with, in real life**, you can scan each other’s QR codes:
+**To add someone who you are with, in real life**, you can _scan each other’s QR codes_:
 
-* To access your QR code, click the ‘My Identity’ button and ask the other person to click ‘Scan code to add to network’. Then, point their camera to the QR code on your phone screen.  
+* To access your QR code, click the **‘My Identity’ button** and _ask the other person to click ‘Scan code to add to network’_. Then, point their camera to the QR code on your phone screen.  
 
-* To scan their QR code, click ‘Scan code to add to network’, ask the other person to click ‘My Identity’, and point your camera to their code. Once you both type in each other’s names, you will be in each other’s support network. 
+* To scan their QR code, _click ‘Scan code to add to network’_, _ask the other person to click ‘My Identity’_, and point your camera to their code. Once you both type in each other’s names, you will be in each other’s support network. 
 
 This process is end-to-end encrypted. 
- 
 
 **To add someone over SMS**
 
-Click the ‘Share identity link using SMS’. Select the contacts you would like to share the link with. Then, click the purple send button in the bottom right corner. 
+Click the _‘Share identity link using SMS’_. **Select the contacts** you would like to share the link with. You can use the search button in the top right corner to make this easier. Then, **click the purple send button** in the bottom right corner. 
 
 
 **To add someone over a 3rd party messaging app**
 
-Click the share button and choose an app to send the link over. 
+Click the _Share identity link_ button and choose an app to send the link over.
  
 
 ## Share Wellbeing Diary with people in my support network 
 
 Once you have added at least one person to your support network, your network will be displayed on the Network page. 
 
-To share to a particular person in your network, click the ‘Share’ button next to this person’s name and click ‘Share wellbeing graph’. 
+To share with a particular person in your network, click the **‘Share’ button** next to this person’s name and click **‘Share wellbeing graph’**. 
 
  
 ## View my support network’s Wellbeing Diary 
 
-To view someone in your support network’s Wellbeing Diary, they must have shared their graph with you. On the network page, click ‘View’ beside the name of the person who shared it with you, and then ‘View wellbeing graph’. 
+To view someone in your support network’s Wellbeing Diary, they must have shared their graph with you. On the network page, click **‘View’ beside the name of the person** who shared it with you, and then **‘View wellbeing graph’**. 
 
-If someone has shared their Wellbeing Diary with you but it is not showing up on Network page, pull down on the network page to reload the data.
+If someone has shared their Wellbeing Diary with you but it is _not showing up_ on Network page, _pull down_ on the network page to reload the data.
 
-Unread wellbeing diaries will be found at the top of your support network and can be identified as having a message icon and dark blue text. 
+**Unread wellbeing diaries** will be found at the top of your support network and can be identified as having **a message icon and dark blue text**. 
 
 ## How to nudge/send a step goal to someone in my network 
 
-On the network page, click ‘Send’ Next to the person’s name, and click ‘Send step goal’. 
+On the network page, click _‘Send’_ Next to the person’s name, and click _‘Send step goal’_. 
 
-Drag the circle clockwise around the meter to increase the number of steps you wish to set. Then, click the Send button inside the meter.  
+**Drag the circle clockwise** around the meter to increase the number of steps you wish to set. Then, click the Send button inside the meter.  
 
 ## How to view progress on a step goal that was sent to me 
 
