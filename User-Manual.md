@@ -68,7 +68,7 @@ You can only add people who already have NudgeMe downloaded on their phone.
 
 Navigate to the Network page to add people to your network. 
 
-To add someone who you are with in real life, you can scan each other’s QR codes.  
+**To add someone who you are with, in real life**, you can scan each other’s QR codes.  
 
 To access your QR code, click the ‘My Identity’ button and ask the other person to click ‘Scan code to add to network’. Then, point their camera to the QR code on your phone screen.  
 
@@ -77,54 +77,39 @@ To scan their QR code, click ‘Scan code to add to network’, ask the other pe
 This process is end-to-end encrypted. 
  
 
-_To add someone over SMS_
+**To add someone over SMS**
 
 Click the ‘Share identity link using SMS’. Select the contacts you would like to share the link with. Then, click the purple send button in the bottom right corner. 
 
- 
 
-_To add someone over a 3rd party messaging app_
+**To add someone over a 3rd party messaging app**
 
 Click the share button and choose an app to send the link over. 
-
  
 
-Share Wellbeing Diary with people in my support network 
+## Share Wellbeing Diary with people in my support network 
 
 Once you have added at least one person to your support network, your network will be displayed on the Network page. 
 
 To share to a particular person in your network, click the ‘Share’ button next to this person’s name and click ‘Share wellbeing graph’. 
 
  
-
-View my support network’s Wellbeing Diary 
+## View my support network’s Wellbeing Diary 
 
 To view someone in your support network’s Wellbeing Diary, they must have shared their graph with you. On the network page, click ‘View’ beside the name of the person who shared it with you, and then ‘View wellbeing graph’. 
 
- 
-
-If someone has shared their Wellbeing Diary with you but it is not showing up on Network page, pull down on your list of friends to reload it. 
-
- 
+If someone has shared their Wellbeing Diary with you but it is not showing up on Network page, pull down on the network page to reload the data.
 
 Unread wellbeing diaries will be found at the top of your support network and can be identified as having a message icon and dark blue text. 
 
- 
-
-How to nudge/send a step goal to someone in my network 
+## How to nudge/send a step goal to someone in my network 
 
 On the network page, click ‘Send’ Next to the person’s name, and click ‘Send step goal’. 
 
- 
-
 Drag the circle clockwise around the meter to increase the number of steps you wish to set. Then, click the Send button inside the meter.  
 
- 
-
-How to view progress on a step goal that was sent to me 
+## How to view progress on a step goal that was sent to me 
 
 On the network page, click ‘View’ and then ‘View step goal’.  
-
- 
 
 If this person has set you a goal, you will be redirected to a page that shows you your progress in completing the number of steps you were set since they set you the step goal. 
