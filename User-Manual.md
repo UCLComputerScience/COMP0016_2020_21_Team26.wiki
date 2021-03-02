@@ -35,16 +35,16 @@ To do this:
 
 1. Click on the first number to reveal a dropdown menu that will let you pick which hour you would prefer to receive the wellbeing check notification. 
 
-1. Click om the second number to reveal a dropdown menu that will let you pick which minute you would prefer to receive the wellbeing notification. 
+1. Click on the second number to reveal a dropdown menu that will let you pick which minute you would prefer to receive the wellbeing notification. 
 
 1. Once you have completed steps 1-3, click the ‘Reschedule’ button. 
 
-**How to use the Wellbeing page**
-_What is my Wellbeing Diary?_
+## How to use the Wellbeing page
+**What is my Wellbeing Diary?**
 
 Your Wellbeing Diary is a graph that displays your wellbeing levels, and step counts from past weeks. 
 
-_How to view my Wellbeing Diary_
+**How to view my Wellbeing Diary**
 
 You can find wellbeing and step data from past weeks in the ‘Wellbeing’ page. It is represented by a bar chart, where purple bars represent wellbeing levels, and blue bars represent steps for each week.  
 
@@ -52,7 +52,7 @@ During week 1, there will be no blue bar as NudgeMe only started counting your s
 
 The green region on the graph represents the range between the minimum 1000 weekly steps that is healthy and the recommended 70,000 steps per week.  
 
-_Share Wellbeing Diary with people using a 3rd party messaging app_
+**Share Wellbeing Diary with people using a 3rd party messaging app**
 
 If you want to share your wellbeing diary with people who are not in your support network: 
 
