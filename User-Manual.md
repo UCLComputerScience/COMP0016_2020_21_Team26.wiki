@@ -44,7 +44,7 @@ _What is my Wellbeing Diary? _
 
 Your Wellbeing Diary is a graph that displays your wellbeing levels, and step counts from past weeks. 
 
-_How to view my Wellbeing Diary _
+_How to view my Wellbeing Diary_
 
 You can find wellbeing and step data from past weeks in the ‘Wellbeing’ page. It is represented by a bar chart, where purple bars represent wellbeing levels, and blue bars represent steps for each week.  
 
