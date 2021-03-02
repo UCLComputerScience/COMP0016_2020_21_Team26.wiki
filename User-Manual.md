@@ -21,8 +21,7 @@ NudgeMe has 4 pages:
 * Set step goals to those in your network to encourage movement for those in your network who have low wellbeing levels or steps. 
 
 
-***
-
+## Instructions 
 ### How to use these features 
 **Schedule notification to report wellbeing once a week **
 
