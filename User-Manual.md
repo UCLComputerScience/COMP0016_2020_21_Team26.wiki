@@ -27,7 +27,7 @@ NudgeMe has 4 pages:
 
 You will be asked to choose a date and time for your ‘Wellbeing Check’ notification in the onboarding process when you first download the app. 
 
-You can change the date and time of this notification in the Settings page.  
+You can **change the date and time of this notification** in the Settings page.  
 
 To do this: 
 
@@ -39,3 +39,23 @@ To do this:
 
 1. Once you have completed steps 1-3, click the ‘Reschedule’ button. 
 
+**How to use the Wellbeing page**
+_What is my Wellbeing Diary? _
+
+Your Wellbeing Diary is a graph that displays your wellbeing levels, and step counts from past weeks. 
+
+_How to view my Wellbeing Diary _
+
+You can find wellbeing and step data from past weeks in the ‘Wellbeing’ page. It is represented by a bar chart, where purple bars represent wellbeing levels, and blue bars represent steps for each week.  
+
+During week 1, there will be no blue bar as NudgeMe only started counting your steps when you downloaded the app. Therefore, your first wellbeing check had a step count of 0.  
+
+The green region on the graph represents the range between the minimum 1000 weekly steps that is healthy and the recommended 70,000 steps per week.  
+
+_Share Wellbeing Diary with people using a 3rd party messaging app _
+
+If you want to share your wellbeing diary with people who are not in your support network: 
+
+1. Navigate to the Wellbeing Diary page of the app and click the share button at the bottom.  
+
+1. Choose the third-party app you wish to share with and send a pdf containing your graph to them. 
