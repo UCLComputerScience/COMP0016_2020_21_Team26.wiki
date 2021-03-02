@@ -58,7 +58,7 @@ If you want to share your wellbeing diary with people who are not in your networ
 
 1. Choose the third-party app you wish to share with and send a pdf containing your graph to them. 
 
-If you want to share your wellbeing diary with people who are in your network, navigate to the Share Wellbeing Diary with people in my support network section.
+If you want to share your wellbeing diary with people who are in your network, navigate to the _Share Wellbeing Diary with people in my support network_ section.
 
 ## How to use the Support network page 
 
