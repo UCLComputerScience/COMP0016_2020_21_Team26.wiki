@@ -1,4 +1,6 @@
 ## Introduction 
+NudgeMe is an application that encourages people to look after themselves, especially in this time where people are isolated, and their mental wellbeing is suffering as a result. The ways it does this are by allowing users to keep a weekly record of their wellbeing and encouraging users to share their wellbeing and go on walks. 
+
 NudgeMe has 4 pages: 
 * Wellbeing Diary 
 * Home
@@ -30,7 +32,7 @@ Your Wellbeing Diary is a graph that displays your wellbeing levels, and step co
 
 ### How to view my Wellbeing Diary
 
-You can find wellbeing and step data from past weeks in the ‘Wellbeing’ page. It is represented by a bar chart, where purple bars represent wellbeing levels, and blue bars represent steps for each week.  
+You can find wellbeing and step data from past weeks on the ‘Wellbeing’ page. It is represented by a bar chart, where purple bars represent wellbeing levels, and blue bars represent steps for each week.  
 
 During week 1, there will be no blue bar as NudgeMe only started counting your steps when you downloaded the app. Therefore, your first wellbeing check had a step count of 0.  
 
@@ -105,7 +107,7 @@ If this person has set you a goal, you will be redirected to a page that shows y
 ## How to use the Settings page
 
 ### My postcode has changed. How do I update my postcode?
-You will be asked to enter the first half of your postcode in the onboarding process when you first download the app. It is required to be between 2-4 characters and must consist of numbers and letters only.
+You will be asked to enter the first half of your postcode during the onboarding process when you first download the app. It is required to be between 2-4 characters and must consist of numbers and letters only.
 
 If your postcode has changed, you can update it in the Postcode section of the Settings page by doing the following:
 1. Navigate to this page by clicking on the Postcode bar on the Settings page.
@@ -113,7 +115,7 @@ If your postcode has changed, you can update it in the Postcode section of the S
 1. Click the blue change button
 
 ### My support code has changed. How do I update my support code?
-You will be asked to enter your support code in the onboarding process when you first download the app. 
+You will be asked to enter your support code during the onboarding process when you first download the app. 
 
 If your support code has changed, you can update it in the Support Code section of the Settings page by doing the following:
 1. Navigate to this page by clicking on the Support Code bar on the Settings page.
@@ -121,11 +123,14 @@ If your support code has changed, you can update it in the Support Code section 
 1. Click the blue change button
 
 ### How do I change my data permissions?
+You will be asked whether you wish to share your data during the onboarding process when you first download the app. To change this setting:
+* Navigate to Settings page and press the switch next to _Share Data_. 
+* If the switch is grey, you are not sharing your data. If the switch is blue, you are sharing your data.
 
 ### How do I schedule/reschedule the Wellbeing Check notification?
-You will be asked to choose a date and time for your ‘Wellbeing Check’ notification in the onboarding process when you first download the app. Clicking on this notification will prompt you to report your wellbeing once a week.
+You will be asked to choose a date and time for your ‘Wellbeing Check’ notification during the onboarding process when you first download the app. Clicking on this notification will prompt you to report your wellbeing once a week.
 
-You can **change the date and time of this notification** in the Settings page.  
+You can **change the date and time of this notification** on the Settings page.  
 
 To do this: 
 
