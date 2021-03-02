@@ -21,21 +21,7 @@ NudgeMe has 4 pages:
 
 
 # Instructions 
-## How to use the Settings page
-### How do I schedule the Wellbeing Check notification?
-You will be asked to choose a date and time for your ‘Wellbeing Check’ notification in the onboarding process when you first download the app. Clicking on this notification will prompt you to report your wellbeing once a week.
 
-You can **change the date and time of this notification** in the Settings page.  
-
-To do this: 
-
-1. Click on the weekday to reveal a drop-down menu. From this, pick which day of the week you would prefer to receive the wellbeing check notification. 
-
-1. Click on the first number to reveal a dropdown menu that will let you pick which hour you would prefer to receive the wellbeing check notification. 
-
-1. Click on the second number to reveal a dropdown menu that will let you pick which minute you would prefer to receive the wellbeing notification. 
-
-1. Once you have completed steps 1-3, click the ‘Reschedule’ button. 
 
 ## How to use the Wellbeing page
 ### What is my Wellbeing Diary?
@@ -115,3 +101,39 @@ Drag the circle clockwise around the meter to increase the number of steps you w
 On the network page, click ‘View’ and then ‘View step goal’.  
 
 If this person has set you a goal, you will be redirected to a page that shows you your progress in completing the number of steps you were set since they set you the step goal. 
+
+## How to use the Settings page
+
+### My postcode has changed. How do I update my postcode?
+You will be asked to enter the first half of your postcode in the onboarding process when you first download the app. It is required to be between 2-4 characters and must consist of numbers and letters only.
+
+If your postcode has changed, you can update it in the Postcode section of the Settings page by doing the following:
+1. Navigate to this page by clicking on the Postcode bar on the Settings page.
+1. Enter your postcode inside the purple box
+1. Click the blue change button
+
+### My support code has changed. How do I update my support code?
+You will be asked to enter your support code in the onboarding process when you first download the app. 
+
+If your support code has changed, you can update it in the Support Code section of the Settings page by doing the following:
+1. Navigate to this page by clicking on the Support Code bar on the Settings page.
+1. Enter your new support code inside the purple box
+1. Click the blue change button
+
+### How do I change my data permissions?
+
+### How do I schedule/reschedule the Wellbeing Check notification?
+You will be asked to choose a date and time for your ‘Wellbeing Check’ notification in the onboarding process when you first download the app. Clicking on this notification will prompt you to report your wellbeing once a week.
+
+You can **change the date and time of this notification** in the Settings page.  
+
+To do this: 
+
+1. Click on the weekday to reveal a drop-down menu. From this, pick which day of the week you would prefer to receive the wellbeing check notification. 
+
+1. Click on the first number to reveal a dropdown menu that will let you pick which hour you would prefer to receive the wellbeing check notification. 
+
+1. Click on the second number to reveal a dropdown menu that will let you pick which minute you would prefer to receive the wellbeing notification. 
+
+1. Once you have completed steps 1-3, click the ‘Reschedule’ button. 
+
