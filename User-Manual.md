@@ -68,11 +68,11 @@ You can only add people who already have NudgeMe downloaded on their phone.
 
 Navigate to the Network page to add people to your network. 
 
-**To add someone who you are with, in real life**, you can scan each other’s QR codes.  
+**To add someone who you are with, in real life**, you can scan each other’s QR codes:
 
-To access your QR code, click the ‘My Identity’ button and ask the other person to click ‘Scan code to add to network’. Then, point their camera to the QR code on your phone screen.  
+* To access your QR code, click the ‘My Identity’ button and ask the other person to click ‘Scan code to add to network’. Then, point their camera to the QR code on your phone screen.  
 
-To scan their QR code, click ‘Scan code to add to network’, ask the other person to click ‘My Identity’, and point your camera to their code. Once you both type in each other’s names, you will be in each other’s support network. 
+* To scan their QR code, click ‘Scan code to add to network’, ask the other person to click ‘My Identity’, and point your camera to their code. Once you both type in each other’s names, you will be in each other’s support network. 
 
 This process is end-to-end encrypted. 
  
