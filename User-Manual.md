@@ -1,4 +1,3 @@
-# How to use NudgeMe
 ## Overview 
 NudgeMe has 4 pages: 
 * Wellbeing Diary 
@@ -21,7 +20,7 @@ NudgeMe has 4 pages:
 * Set step goals to those in your network to encourage movement for those in your network who have low wellbeing levels or steps. 
 
 
-## Instructions 
+# Instructions 
 ## How to schedule your Wellbeing Check notification
 
 You will be asked to choose a date and time for your ‘Wellbeing Check’ notification in the onboarding process when you first download the app. Clicking on this notification will prompt you to report your wellbeing once a week.
