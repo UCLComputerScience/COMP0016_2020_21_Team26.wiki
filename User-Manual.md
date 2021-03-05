@@ -90,7 +90,7 @@ Click the _‘Share identity link using SMS’_. **Select the contacts** you wou
 
 Click the _Share identity link_ button and choose an app to send the link over.
  
-## Share Wellbeing Diary with people in my support network 
+### Share Wellbeing Diary with people in my support network 
 
 Once you have added at least one person to your support network, your network will be displayed on the Network page. 
 
@@ -98,7 +98,7 @@ Once you have added at least one person to your support network, your network wi
 
 To share with a particular person in your network, click the **‘Send’ button** next to this person’s name and click **‘Share wellbeing graph’**. 
 
-## View my support network’s Wellbeing Diary 
+### View my support network’s Wellbeing Diary 
 
 To view someone in your support network’s Wellbeing Diary, they must have shared their graph with you. On the network page, click **‘View’ beside the name of the person** who shared it with you, and then **‘View wellbeing graph’**. 
 
@@ -108,7 +108,7 @@ If someone has shared their Wellbeing Diary with you but it is _not showing up_ 
 
 **Unread wellbeing diaries** will be found at the top of your support network and can be identified as having **a message icon and dark blue text**. 
 
-## How to nudge/send a step goal to someone in my network 
+### How to nudge/send a step goal to someone in my network 
 
 On the network page, click _‘Send’_ Next to the person’s name, and click _‘Send step goal’_. 
 
@@ -118,7 +118,7 @@ On the network page, click _‘Send’_ Next to the person’s name, and click _
  
 ![IMG_1657](https://user-images.githubusercontent.com/55795994/109722733-0645f380-7ba5-11eb-9ce9-322b7835996a.PNG)
 
-## How to view progress on a step goal that was sent to me 
+### How to view progress on a step goal that was sent to me 
 
 On the network page, **click ‘View’ **and then **‘View step goal**’.  
 
