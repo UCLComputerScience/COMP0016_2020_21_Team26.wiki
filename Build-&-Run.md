@@ -1,6 +1,6 @@
 # Android
 
-Install flutter, verifying it's been installed correctly with `flutter doctor`, and run `flutter run` with an Android emulator or Android device connected to the system. For a physical device, you must allow the USB debugging.
+Install flutter, verifying it's been installed correctly with `flutter doctor`, and run `flutter run` in the project root directory with an Android emulator or Android device connected to the system. For a physical device, you must allow the USB debugging.
 
 # iOS
 
