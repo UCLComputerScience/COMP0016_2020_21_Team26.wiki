@@ -100,7 +100,7 @@ To share with a particular person in your network, click the **‘Send’ button
 
 ### View my support network’s Wellbeing Diary 
 
-To view someone in your support network’s Wellbeing Diary, they must have shared their graph with you. On the network page, click **‘View’ beside the name of the person** who shared it with you, and then **‘View wellbeing graph’**. 
+To view someone in your support network’s Wellbeing Diary, they must have shared their graph with you. On the network page, click **‘View’** beside the name of the person** who shared it with you, and then **‘View wellbeing graph’**. 
 
 ![IMG_1651](https://user-images.githubusercontent.com/55795994/109722687-ef070600-7ba4-11eb-9171-da95cd423e79.PNG)
 
