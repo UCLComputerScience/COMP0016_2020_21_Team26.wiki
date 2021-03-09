@@ -48,7 +48,7 @@ The **green region** on the graph represents the range between the **minimum 100
 
 If you want to share a pdf of your wellbeing diary with people who are not in your network **using a 3rd party messaging app**: 
 
-1. Navigate to the Wellbeing Diary page of the app and **click the share button (on the right above the graph)*.  
+1. Navigate to the Wellbeing Diary page of the app and *click the share button (on the right above the graph)*.  
 
 1. Choose the third-party app you wish to share with and **send a pdf** containing your graph to them. 
 
