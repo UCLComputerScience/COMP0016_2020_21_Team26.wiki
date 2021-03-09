@@ -120,7 +120,7 @@ On the network page, click _‘Send’_ Next to the person’s name, and click _
 
 ### How to view progress on a step goal that was sent to me 
 
-On the network page, **click ‘View’ **and then **‘View step goal**’.  
+On the network page, **click ‘View’** **and then **‘View step goal**’.  
 
 If this person has set you a goal, you will be redirected to a page that shows you your progress (in completing the number of steps you were set since they set you the step goal. 
 
